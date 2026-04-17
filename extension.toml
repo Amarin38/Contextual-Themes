@@ -1,0 +1,7 @@
+id = "contextual-themes"
+name = "Contextual-Themes"
+version = "0.1.0"
+schema_version = 1
+authors = ["Agustin Marino"]
+description = "Multiple themes for Zed based on the language being edited"
+repository = "https://github.com/Amarin38/Contextual-Themes"

@@ -1,0 +1,152 @@
+{
+  "name": "Contextual-Zed",
+  "author": "Agustin Marino",
+  "themes": [
+    {
+      "name": "Java Theme Dark",
+      "appearance": "dark",
+      "style": {
+        "hint": "#51504F",
+
+        "warning.background": "#78450BFF",
+        "warning.border": "#e0af68",
+
+        "error.background": "#48161bff",
+        "error.border": "#f7768e",
+
+        "info.background": "#1a1b26",
+        "info.border": "#7aa2f7",
+
+        "status_bar": {
+          "git_status.modified": "#F28F3B",
+          "git_status.added": "#78BC61",
+          "git_status.deleted": "#E64747"
+        },
+
+        "editor": {
+          "background": "#292827"
+        },
+
+        "panel": {
+          "background": "#78BC61"
+        },
+
+        "syntax": {
+          "string": { "color": "#78BC61" },
+          "comment": { "color": "#585E5C" },
+
+          "variable": { "color": "#CFCFCFFF" },
+          "property": { "color": "#FACD5C" },
+
+          "punctuation.bracket": { "color": "#829399", "font_weight": 520 },
+          "punctuation.delimiter": { "color": "#F06C6D", "font_weight": 520 },
+          "punctuation.list_marker": { "color": "#F06C6D" },
+          "punctuation.markup": { "color": "#F06C6D" },
+          "punctuation.special": { "color": "#829399" },
+
+          "type": {
+            "color": "#B477C7",
+            "font_style": "italic"
+          },
+          "enum": { "color": "#2C9E94" },
+          "namespace": { "color": "#2C9E94" },
+          "variant": { "color": "#2C9E94" },
+
+          "function": { "color": "#349BD9" },
+          "constructor": { "color": "#BD4D65" },
+          "attribute": { "color": "#FACD5C" },
+
+          "keyword": {
+            "color": "#DB873D",
+            "font_style": "italic"
+          },
+          "operator": {
+            "color": "#D5573B",
+            "font_weight": 520
+          },
+          "preproc": { "color": "#CABA53" },
+
+          "number": { "color": "#D54343" },
+          "boolean": { "color": "#D54343" },
+
+          "variable.special": { "color": "" },
+          "label": { "color": "" },
+          "constant": { "color": "" }
+        }
+      }
+    },
+    {
+      "name": "Python Theme Dark",
+      "appearance": "dark",
+      "style": {
+        "hint": "#51504F",
+
+        "warning.background": "#78450BFF",
+        "warning.border": "#e0af68",
+
+        "error.background": "#48161bff",
+        "error.border": "#f7768e",
+
+        "info.background": "#1a1b26",
+        "info.border": "#7aa2f7",
+
+        "status_bar": {
+          "git_status.modified": "#F28F3B",
+          "git_status.added": "#78BC61",
+          "git_status.deleted": "#E64747"
+        },
+
+        "editor": {
+          "background": "#292827"
+        },
+
+        "panel": {
+          "background": "#78BC61"
+        },
+
+        "syntax": {
+          "string": { "color": "#78BC61" },
+          "comment": { "color": "#585E5C" },
+
+          "variable": { "color": "#CFCFCFFF" },
+          "property": { "color": "#FACD5C" },
+
+          "punctuation.bracket": { "color": "#829399", "font_weight": 520 },
+          "punctuation.delimiter": { "color": "#F06C6D", "font_weight": 520 },
+          "punctuation.list_marker": { "color": "#F06C6D" },
+          "punctuation.markup": { "color": "#F06C6D" },
+          "punctuation.special": { "color": "#829399" },
+
+          "type": {
+            "color": "#B477C7",
+            "font_style": "italic"
+          },
+          "enum": { "color": "#2C9E94" },
+          "namespace": { "color": "#2C9E94" },
+          "variant": { "color": "#2C9E94" },
+
+          "function": { "color": "#349BD9" },
+          "constructor": { "color": "#BD4D65" },
+          "attribute": { "color": "#FACD5C" },
+
+          "keyword": {
+            "color": "#DB873D",
+            "font_style": "italic"
+          },
+          "operator": {
+            "color": "#D5573B",
+            "font_weight": 520
+          },
+          "preproc": { "color": "#CABA53" },
+
+          "number": { "color": "#D54343" },
+          "boolean": { "color": "#D54343" },
+
+          "variable.special": { "color": "" },
+          "label": { "color": "" },
+          "constant": { "color": "" }
+        }
+      }
+    }
+  ]
+}
